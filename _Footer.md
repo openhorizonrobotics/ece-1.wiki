@@ -1,1 +1,1 @@
-Created and maintained by Open Horizon® under the AGPLv3 licence. Visit the full repository at https://github.com/openhorizonrobotics/ece-1.
+Created and maintained by Open Horizon® under the GNU AGPLv3 licence. Visit the full repository at https://github.com/openhorizonrobotics/ece-1.
