@@ -39,5 +39,52 @@ As a special case of this equation: if you have just two resistors in parallel, 
 ![image](https://github.com/user-attachments/assets/d807d0c9-07f0-407c-add9-75bfb3d1ef1c)  
 
 # Variable Resistors : The Potentiometer -  
+A potentiometer is a manually controlled variable resistor with 3 terminals. Two of the terminals are connected to the opposite ends of a resistive element, and the third terminal connects to a sliding contact, called a wiper, moving over the resistive element. The potentiometer essentially functions as a variable resistance divider. The resistive element can be seen as two resistors in series (the total potentiometer resistance), where the wiper position determines the resistance ratio of the first resistor to the second resistor. If a reference voltage is applied across the end terminals, the position of the wiper determines the output voltage of the potentiometer.  
+![image](https://github.com/user-attachments/assets/515a3710-1fc8-46b8-9e68-04efd430c47f)  
+For more clear understanding on how potetiometers work, I recommend watching [this](https://youtu.be/Xb-MZMoUtcQ?si=mM8pOOG35KXUVxaD) video.  
+
+# **Capacitors**-  
+A capacitor is a little like a battery but works completely differently. A battery is an electronic device that converts chemical energy into electrical energy, whereas a capacitor is an electronic component that stores electrostatic energy in an electric field. It consists of two electrical conductors that are separated by a distance.  The space between the conductors may be filled by vacuum or with an insulating material known as a dielectric. The ability of the capacitor to store charges is known as capacitance.  
+![cap](https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL2NhcGFjaXRvci0xLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjAwfSwidG9Gb3JtYXQiOiJhdmlmIn19)  
+Watch [this](https://youtu.be/X4EUwTwZ110?si=yEt8521ZlFgesjIO) video to clearly understand the internal working of a capacitor and how it stores charge and discharges, and it's various uses.  
+The various types of capacitors that are used in electrical circuits are shown below:  
+![image](https://github.com/user-attachments/assets/83533d9d-aaf9-4143-bf23-07c8aafa7c6d)   
+
+Just like resistors, we can have series and parallel combinations for capacitors too, but capacitors behave differently than resistors :  
+![seriesparallel](https://i.ytimg.com/vi/4TEGFibotyM/sddefault.jpg)  
+
+# **Inductor**-  
+Inductors are coil-like structures that are found in electronic circuits. The coil is an insulated wire that is looped around the central core. Inductors are mostly used to decrease or control the electric spikes by storing energy temporarily in an electromagnetic field, and then releasing it back into the circuit. Whenever the current across the inductor changes, it either acquires charge or loses the charge in order to equalise the current passing through it. The inductor is also called a choke, a reactor or just a coil. An inductor is described by its distinctive nature of inductance, which is defined as the ratio of the voltage to the rate of change of current. Inductance is a result of the induced magnetic field on the coil.  
+![inductor](https://www.iqsdirectory.com/articles/electric-coil/inductors-and-inductor-coils/inductor.jpg)  
+
+
+## Capacitor vs Inductor: 
+We've seen that both capacitors and inductors store charge . So what is practically the difference between the two?. 
+| Feature | Capacitor | Inductor |
+|---|---|---|
+| Energy Storage | Stores energy in an electric field between two plates | Stores energy in a magnetic field around a coil |
+| Opposition to Change | Opposes changes in voltage | Opposes changes in current |
+| Behavior with AC Signals | Acts as a low impedance path for high-frequency signals | Acts as a high impedance path for high-frequency signals |
+| Phase Relationship | Voltage leads current by 90 degrees | Current leads voltage by 90 degrees |  
+
+### Choosing Between Capacitor and Inductor
+
+### Which is Better?
+Neither is universally "better"; the choice depends on the application.
+
+### Capacitor Preferred
+- High-frequency AC filtering or decoupling.
+- Storing small amounts of energy.
+- Designing compact circuits.
+- Blocking DC while passing AC.
+
+### Inductor Preferred
+- Low-frequency AC filtering (e.g., power lines).
+- Energy transfer in transformers or SMPS.
+- Situations requiring high current handling.
+- Smoothing current in DC-DC converters.
+
+
+
 
 
