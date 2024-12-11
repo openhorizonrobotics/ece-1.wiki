@@ -36,5 +36,8 @@ When connected in series resistor values simply add up.
 The total resistance of N resistors in parallel is the inverse of the sum of all inverse resistances. This equation might make more sense than that last sentence:  
 ![image](https://github.com/user-attachments/assets/e3bc213f-b3d9-425b-8f87-c7a9ffc19c4a)
 As a special case of this equation: if you have just two resistors in parallel, their total resistance can be calculated with this slightly-less-inverted equation:  
-![image](https://github.com/user-attachments/assets/d807d0c9-07f0-407c-add9-75bfb3d1ef1c)
+![image](https://github.com/user-attachments/assets/d807d0c9-07f0-407c-add9-75bfb3d1ef1c)  
+
+# Variable Resistors : The Potentiometer -  
+
 
