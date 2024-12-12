@@ -82,7 +82,13 @@ Neither is universally "better"; the choice depends on the application.
 - Low-frequency AC filtering (e.g., power lines).
 - Energy transfer in transformers or SMPS.
 - Situations requiring high current handling.
-- Smoothing current in DC-DC converters.
+- Smoothing current in DC-DC converters.  
+
+
+So far we've looked at a couple of passive components that are used in circuits, but to power up these components, we need some active components like batteries. Let's look into more details about batteries and power sources.   
+
+# Battery:  
+
 
 
 
