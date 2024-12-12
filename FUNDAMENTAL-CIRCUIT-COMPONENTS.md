@@ -88,7 +88,56 @@ Neither is universally "better"; the choice depends on the application.
 So far we've looked at a couple of passive components that are used in circuits, but to power up these components, we need some active components like batteries. Let's look into more details about batteries and power sources.   
 
 # Battery:  
+A **battery** is a device that provides a constant voltage and acts as a source of electrical energy. It consists of one or more cells that store energy chemically and convert it into electrical energy to power electronic components or devices.   
+### Key Features in Circuits
 
+1. **Voltage Source**:  
+   A battery provides a specific voltage (e.g., 1.5V, 3.7V, 12V), which determines the potential difference across its terminals.
+
+2. **Polarity**:  
+   Batteries have positive (anode) and negative (cathode) terminals, which must be correctly connected to the circuit to ensure proper operation.
+
+3. **Energy Storage**:  
+   Batteries store energy, enabling circuits to operate without direct connection to a continuous power supply.
+
+4. **Capacity**:  
+   Measured in ampere-hours (Ah) or milliampere-hours (mAh), it indicates how long the battery can supply a given amount of current.
+
+5. **Current Supply**:  
+   Batteries provide current based on the load connected to them and have limits determined by their internal resistance and chemistry.
+
+## Types of batteries:  
+There are various types of battteries available in the market- Lithium ion (Li-ion), Lithium Polymer (Li-Po), Nickel Cadmium (NiCd) etc. They come in a variety of configurations like single cell batteries, double cell and so on. Batteries can come in series configuration or parallel configuration. A battery pack with two Cells in series is called a 2S battery.   
+Similary one with 2 cells in series and 1 in parallel is called 2S1P battery. The configuration depends on specific requirements such as more capacity, more current output etc.  
+In robotic applications, the most commonly used batteries are LiPo and Li-ion batteries.  
+You can use any of these depending on specific use case, but there are a lot of random letters and numbers on a battery that might look confusing at first. Let's decode these markings and numbers so you can choose your required battery properly.  
+![bat](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT3tQxNUB5BrRJmDsnu0rS3hmiLz5-r2grkQ&s)  
+### Explanation of Battery Ratings
+
+1. **Capacity (1500mAh)**:  
+   This indicates the energy storage capacity of the battery. A 1500mAh battery can theoretically provide 1500 milliamps (1.5 amps) of current for one hour.
+
+2. **Nominal Voltage (14.8V)**:  
+   This is the average voltage the battery provides during normal operation. A 14.8V battery typically consists of four cells (each 3.7V nominal voltage) connected in series.
+
+3. **C-Rating (120C)**:  
+   This specifies the maximum discharge rate of the battery. Multiply the capacity (in Ah) by the C-rating to find the max current the battery can supply:  
+   \( 1500mAh \times 120C = 180,000mA = 180A \).  
+   This means the battery can deliver up to 180 amps safely for short periods.
+
+4. **Cells (4S)**:  
+   The "4S" denotes that the battery has four cells connected in series. Each cell provides a nominal 3.7V, resulting in a total nominal voltage of \( 4 \times 3.7V = 14.8V \).
+
+5. **Balance Plug**:  
+   This is used to connect the battery to a balance charger, which ensures all cells are charged equally to prevent overcharging or undercharging any individual cell.  
+
+
+# The Breadboard:  
+
+The purpose of the breadboard is to make quick electrical connections between components- like resistors, LEDs, capacitors, etc- so that you can test your circuit before permanently soldering it together.  Breadboards have many small sockets on them, and some groups of sockets are electrically connected to each other.  On the underside of the board there are many small metal strips which physically connect certain groups of sockets together and allow electricity to flow freely between them.  These strips are probably not visible on the underside of your breadboard, but the third picture shows how they are organized.
+![BREAD](https://openlab.citytech.cuny.edu/emtlabs/files/2018/02/BreadBoard_fig_01.png)  
+
+Watch [this](https://youtu.be/6WReFkfrUIk?si=_HXEnrZ8i-bWS1wL)  video to understand clearly how to use a breadboard and build circuits with it !
 
 
 
