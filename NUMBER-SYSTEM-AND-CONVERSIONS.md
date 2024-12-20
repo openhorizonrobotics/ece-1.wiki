@@ -111,7 +111,10 @@ The number system with base value **16** is termed as the **Hexadecimal Number S
 - \(1096_{10}\) can be written as \(448_{16}\)  
 - \(4090_{10}\) can be written as \(FFA_{16}\)  
 
-**Note:** Hexadecimal Numbers are useful for representing memory addresses in computer systems.
+**Note:** Hexadecimal Numbers are useful for representing memory addresses in computer systems.  
+
+# Number system Conversion methods:  
+
 
 
 
