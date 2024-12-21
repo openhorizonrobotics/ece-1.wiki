@@ -115,6 +115,43 @@ The number system with base value **16** is termed as the **Hexadecimal Number S
 
 # Number system Conversion methods:  
 
+## Decimal to Binary Conversion
+
+To convert a decimal number to binary, divide the decimal number by 2 repeatedly and record the remainder. The binary representation is obtained by writing the remainders in reverse order (from bottom to top).
+
+## Example: Convert (25)₁₀ to Binary
+
+Let us create a table based on this question:
+
+| Operation   | Output | Remainder |
+|-------------|--------|-----------|
+| 25 ÷ 2      | 12     | 1 (MSB)   |
+| 12 ÷ 2      | 6      | 0         |
+| 6 ÷ 2       | 3      | 0         |
+| 3 ÷ 2       | 1      | 1         |
+| 1 ÷ 2       | 0      | 1 (LSB)   |
+
+### Binary Representation
+From the table, write the remainders in reverse order:
+
+**(25)₁₀ = (11001)₂**  
+
+## Binary to Decimal Conversion
+
+To convert a binary number to a decimal number, use the multiplication method. Each digit of the binary number is multiplied by the base (2) raised to a power, starting from the most significant bit (MSB) to the least significant bit (LSB), with the power reducing from left to right.
+
+### Example: Convert (1101)₂ to Decimal
+
+Given a binary number **(1101)₂**.
+
+Multiply each digit from MSB to LSB by 2 raised to the respective power:
+
+1 × 2³ + 1 × 2² + 0 × 2¹ + 1 × 2⁰  
+= 8 + 4 + 0 + 1 = 13 
+### Decimal Representation  
+**(1101)₂ = (13)₁₀**  
+
+If you wanna study in depth about more number system conversions, you can refer [this](https://www.geeksforgeeks.org/number-system-and-base-conversions/?ref=lbp) link.
 
 
 
