@@ -79,5 +79,30 @@ Microcontrollers can be categorized into several types based on various factors 
 - ARM Microcontrollers: Widely used across various industries due to their performance and energy efficiency.
 
 
-These different types of microcontrollers cater to a wide range of applications, from simple consumer electronics to complex industrial systems and automotive controls.
+These different types of microcontrollers cater to a wide range of applications, from simple consumer electronics to complex industrial systems and automotive controls.  
+
+# Microcontrollers vs Microprocessors:  
+There is often confusion with regards to precisely what defines a microcontroller vs a microprocessor (MP) or System on Chip (SoC).
+
+In a nutshell, a microcontroller is a simplified, single-task version of a SoC. Although an MCU technically contains a CPU or processor of sorts as part of its integrated circuit, it is a much more simplified version. This reduced-power microprocessor effectively functions as a simple CPU or brain for the microcontroller unit, giving the MCU the basic ability to perform its single programmed role.
+
+In terms of laying out the other key differences between a microprocessor and a microcontroller, the easiest definition is to talk in terms of components. A true microprocessor does not contain any memory (RAM or ROM) or I/O ports and can only operate as part of wider embedded systems. The instruction sets telling a standalone microprocessor how to execute a given function are generally stored externally. In a microcontroller, all these various components - including the simplified processor - are combined into a single self-contained unit.   
+
+## Microcontrollers vs Microprocessors: Performance Breakdown
+
+### Microcontrollers
+- Are an entirely self-contained unit that contains a very simple CPU or microprocessor  
+- Are used for a single specific application, as pre-programmed by the user  
+- Are not especially powerful in performance terms; typically, they only draw a small amount of power and contain little in terms of integrated data storage capacity  
+- Need to be programmed by the operator to perform any meaningful role  
+- Cannot operate outside of their specifically programmed remit (the code written for them - and the quality of it - will entirely define their performance)  
+- Are generally meant for use in specific devices or appliances designed to perform one task repeatedly  
+
+### Microprocessors
+- Are much more complex and versatile in terms of function range, and intended for use in more general computing (as opposed to in specialised one-task devices)  
+- Have much faster processor (clock) speeds than MCUs, often measured in gigahertz (GHz) rather than Hz  
+- Are challenging and expensive to manufacture, unlike relatively simple and cheap microcontrollers  
+- Require far more external components (RAM, I/O ports, data storage, EEPROM or flash memory) to operate, none of which are integrated into the MP and must be bought and connected separately  
+- Have a considerably higher power draw and are subsequently much less cost-effective to run continually  
+
 
