@@ -35,8 +35,8 @@ Analog I/O pins in microcontrollers are specialized pins that can handle continu
 The **serial interface** can be used to download programs and for general communication with the development PC. It can also communicate with external peripheral devices.  
 Most controllers include a variety of interfaces such as:  
 - **SPI**  
-- **SCI**  
-- **PCI**  
+- **I2C**  
+- **UART**  
 - **USB**  
 - **Ethernet**  
 
