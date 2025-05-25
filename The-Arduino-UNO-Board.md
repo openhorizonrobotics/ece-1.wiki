@@ -10,7 +10,7 @@
 - An **ICSP header** (In-Circuit Serial Programming header)
 - A **reset button**  
 
-![Arduino UNO board](https://store.arduino.cc/cdn/shop/files/A000066_03.front_1000x750.jpg?v=1727098250)
+![Arduino UNO board](images/Arduino_UNO_board.png)
 
 It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with an AC-to-DC adapter or battery to get started.
 
